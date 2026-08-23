@@ -1,0 +1,6 @@
+# Android/系统临时文件
+*.tmp
+*.log
+.DS_Store
+.thumbnails
+*.cache
